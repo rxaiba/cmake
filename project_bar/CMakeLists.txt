@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16..3.28)
+project(foo LANGUAGES CXX)
+add_executable(bar bar.cpp)
+find_package(foo CONFIG REQUIRED)
+target_link_libraries(bar PRIVATE foo::foo)
